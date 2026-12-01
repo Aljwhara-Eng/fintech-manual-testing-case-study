@@ -1,3 +1,5 @@
+![Manual Software Testing](image-111.png)
+
 # Fintech Manual Testing Case Study
 
 ## Project Overview
