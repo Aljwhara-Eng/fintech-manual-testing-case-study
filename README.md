@@ -1,4 +1,5 @@
-![Manual Software Testing](image-111.png)
+<img width="1000" height="525" alt="image-111" src="https://github.com/user-attachments/assets/5240d267-748b-40f9-a3be-aed64cb67229" />
+
 
 # Fintech Manual Testing Case Study
 
