@@ -1,0 +1,1 @@
+# fintech-manual-testing-case-study
